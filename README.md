@@ -22,8 +22,6 @@ cd arango_taxii_server
 
 **IMPORTANT**: ArangoDB and Postgres must be running. These are not deployed in the compose file.
 
-If you are not sure what you are doing here, [follow the basic setup steps here](https://community.dogesec.com/t/best-way-to-create-databases-for-obstracts/153/2).
-
 ### Configuration options
 
 Arango TAXII Server has various settings that are defined in an `.env` file.
@@ -70,8 +68,6 @@ We realise not everyone will want to use ArangoDB. Here are some other open-sour
 ## Support
 
 If you are a paying DOGESEC customer, please contact our support team.
-
-For everyone else, [minimal support provided via the DOGESEC community](https://community.dogesec.com/).
 
 ## License
 
